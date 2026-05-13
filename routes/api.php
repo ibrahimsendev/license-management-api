@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Api\OrderController;
 use App\Http\Controllers\Api\ProductController;
 use App\Http\Controllers\UserController;
 use Illuminate\Http\Request;
@@ -13,3 +14,5 @@ Route::get('/users', [UserController::class, 'index']);
 Route::get('/users/{user}/licenses', [UserController::class, 'licenses']);
 
 Route::get('/products', [ProductController::class, 'index']);
+
+Route::post('/orders', [OrderController::class, 'store']);
